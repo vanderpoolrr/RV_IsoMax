@@ -5,7 +5,7 @@ A web-based version of _RV IsoMax_ is available at [https://vanderpoolrr.shinyap
 
 ## Overview
 The RShiny app for RV single-beat analysis starts with the user uploading an excel file with the digital single beat in the initial panel. The results are then displayed allowing the user to see the sinusoidal fit with the option to adjust the fit regions. 
-![RV IsoMax analysis steps](RV_IsoMax_overview.PNG)
+![RV IsoMax analysis steps](RV_IsoMax_overview.png)
 ### Step 1
 The user uploads the excel file (.xlsx) with the single-beat RV pressure data where column A has the time in ms and column B has pressure in mmHg. Once the file is uploaded, the program will determine the RV IsoMax regions for the sinusoidal fit (P = a +b * sin(c*t + d)) and the results will be displayed as shown in Step 2. 
 ### Step 2
@@ -14,7 +14,7 @@ The user can then verify the sinusoidal fit (purple) against the orginal RV pres
 The user then has the ability to adjust the contraction and relaxation fit regions in cases of sub-optimal fits. The corresponding pressure derivative plots (dp/dt, d2p/dt2 and d3p/dt3) are displayed as a reference. Best practice is to make only small adjustments to the relaxation region. 
 ### Step 4 
 In the final step, the user then has the option to download the data and analysis results as a Plot, stand-alone table or an Excel File. The 'Download Excel' file includes the analysis data and the generated figure including Pmax, RV end-systolic pressure, max dP/dt and min dP/dt. 
-![Example Excel Output from RV IsoMax](RV_IsoMax_Excel_Output.PNG)
+![Example Excel Output from RV IsoMax](RV_IsoMax_Excel_Output.png)
 
 ### Error Checking
 Additional error checking has been programmed for two commonley encountered errors with using the single-beat program. 1) The sinusoidal fit does not converge and 2) Pmax estimate is less than max RV pressure. 
