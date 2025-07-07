@@ -11,7 +11,7 @@ The RShiny app for RV single-beat analysis starts with the user uploading an exc
 ### Step 1
 The user uploads the excel file (.xlsx) with the single-beat RV pressure data where column A has the time in ms and column B has pressure in mmHg. Once the file is uploaded, the program will determine the RV IsoMax regions for the sinusoidal fit (P = a +b * sin(c*t + d)) and the results will be displayed as shown in Step 2. 
 ### Step 2
-The user can then verify the sinusoidal fit (purple) against the orginal RV pressure waveform (black) to ensure there is overlap of the sinuoid and the RV pressure in the fit regions (blue points). The verticle lines show the landmarks identified using pressure derivatives. Physiologically relevant landmarks including RV end-diastolic pressure (RVEDP), inflection pressure (Pinf), isovolumetric pressure (Pmax) and RV end-systolic pressure (RV ESP) are identified with a label and their specific values are displayed on the right side. 
+The user can then verify the sinusoidal fit (purple) against the orginal RV pressure waveform (black) to ensure there is overlap of the sinusoid and the RV pressure in the fit regions (blue points). The verticle lines show the landmarks identified using pressure derivatives. Physiologically relevant landmarks including RV end-diastolic pressure (RVEDP), inflection pressure (Pinf), isovolumetric pressure (Pmax) and RV end-systolic pressure (RV ESP) are identified with a label and their specific values are displayed on the right side. 
 ### Step 3
 The user then has the ability to adjust the contraction and relaxation fit regions in cases of sub-optimal fits. The corresponding pressure derivative plots (dp/dt, d2p/dt2 and d3p/dt3) are displayed as a reference. Best practice is to make only small adjustments to the relaxation region. 
 ### Step 4 
@@ -24,6 +24,6 @@ Additional error checking has been programmed for two commonley encountered erro
 ## Citation
 1. Brimioulle S, Wauthy P, Ewalenko P, et al. Single-beat estimation of right ventricular end-systolic pressure-volume relationship. Am J Physiol Heart Circ Physiol 2003; 284: H1625–630.
 2. Vanderpool RR, Puri R, Osorio A, Wickstrom K, Desai A, Black S, Garcia JGN, Yuan J, Rischard F. Surfing the Right Ventricular Pressure Waveform: Methods to assess Global, Systolic and Diastolic RV Function from a Clinical Right Heart Catheterization. Pulm Circ. 2019 Apr 29;10(1):2045894019850993. doi: 10.1177/2045894019850993. 
-3. pre-print citation
+3. Pre-print citation to go here.
 
 ## RV IsoMax: R Shiny App
