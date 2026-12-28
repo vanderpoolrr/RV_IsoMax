@@ -23,6 +23,6 @@ The RV IsoMax data analysis pipeline starts with the user selecting and uploadin
 ## Citation
 1. Brimioulle S, Wauthy P, Ewalenko P, et al. Single-beat estimation of right ventricular end-systolic pressure-volume relationship. Am J Physiol Heart Circ Physiol 2003; 284: H1625–630.
 2. Vanderpool RR, Puri R, Osorio A, Wickstrom K, Desai A, Black S, Garcia JGN, Yuan J, Rischard F. Surfing the Right Ventricular Pressure Waveform: Methods to assess Global, Systolic and Diastolic RV Function from a Clinical Right Heart Catheterization. Pulm Circ. 2019 Apr 29;10(1):2045894019850993. doi: 10.1177/2045894019850993. 
-3. Pre-print citation to go here.
+3. Agarwal S, Miller A, Hsu S., Rahaghi FN, Visovatti S, Vanderpool RR. RV IsoMax: Development of a web-based single-beat analysis tool for the determination of RV-PA coupling. medRxiv 2025.07.21.25331587; doi: [https://doi.org/10.1101/2025.07.21.25331587](https://www.medrxiv.org/content/10.1101/2025.07.21.25331587v1)
 
 ## RV IsoMax: R Shiny App
