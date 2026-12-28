@@ -97,29 +97,6 @@ Estimated RV pressure-volume relationships and a results display comparing RV Is
   <em> Figure 6. RV function and derived pressure-volume loops. .</em>
 </p> 
 
-<h2>RV function and estimated pressure-volume loops </h2> 
-<table>
-<tr>
-  <td width="55%" valign="top">
-  
-    <p> Estimated RV pressure-volume relationships and a results display comparing RV IsoMax, second-derivative, and Piecewise outputs </p>  
-    <ul>
-      <li>Select the Pmax estimation method to use for the displayed RV functional assessment.</li>
-      <li>The interface illustrates pressure-based estimates and options to incorporate measured **stroke volume (SV)** and **end-diastolic volume (EDV)** when available.</li>
-      <li>Review the resulting estimated pressure-volume relationships and calculated measures such as **Ees**, **Ees/Ea**, and estimated **RVEF**, as supported by the selected inputs.</li>
-    </ul>
-    
-    <p>
-      <b>Caution:</b> These are reconstructed or estimated pressure-volume relationships, not directly acquired multi-beat pressure-volume loops. Measures involving volume depend on the volume inputs and assumptions used.
-    </p> 
-  </td>
-  <td width="45%" align="center" valign="top">
-    <img src = "RV-IsoMax-Figures/6-PVloop-and-function.png" width = "40%" alt="RV IsoMax: PV loops and RV function">
-     <em> Figure 6. RV function and derived pressure-volume loops. .</em>
-  </td>
-</tr>
-</table>
-
 ## Citation
 1. Brimioulle S, Wauthy P, Ewalenko P, et al. Single-beat estimation of right ventricular end-systolic pressure-volume relationship. Am J Physiol Heart Circ Physiol 2003; 284: H1625–630.
 2. Vanderpool RR, Puri R, Osorio A, Wickstrom K, Desai A, Black S, Garcia JGN, Yuan J, Rischard F. Surfing the Right Ventricular Pressure Waveform: Methods to assess Global, Systolic and Diastolic RV Function from a Clinical Right Heart Catheterization. Pulm Circ. 2019 Apr 29;10(1):2045894019850993. doi: 10.1177/2045894019850993. 
