@@ -18,7 +18,7 @@ The RV IsoMax data analysis pipeline starts with the user selecting and uploadin
   <em> Figure 1. RV IsoMax analysis workflow.</em>
 </p>  
 
-### Data Import and Beat Selection
+## Data Import and Beat Selection
 - Upload the RV pressure-time data and the program should automatically detect Xper 2018, Xper-AZ, and digitized spreadsheet data formats. For digitized spreadsheet data, confirm that time and pressure are correctly interpreted and that the waveform is in the expected units (typically seconds or milliseconds for time and mmHg for pressure, as applicable to the input workflow).
 - Inspect the pressure trace and the automatically detected beat boundaries.
 - Review the identified-beats and select representative beats and exclude beats with artifacts or atypical morphology when appropriate.
@@ -31,7 +31,7 @@ The RV IsoMax data analysis pipeline starts with the user selecting and uploadin
   <em> Figure 2. Data Import and Beat Selection.</em>
 </p>  
 
-### Pmax Estimation and fitting-region review
+## Pmax Estimation and fitting-region review
 The user then has the ability to adjust the contraction and relaxation fit regions in cases of sub-optimal fits. The corresponding pressure derivative plots (dp/dt, d2p/dt2 and d3p/dt3) are displayed as a reference. Best practice is to make only small adjustments to the relaxation region. 
 
 - The application automatically identifies candidate isovolumetric contraction and relaxation regions and performs an initial sinusoidal fit to estimate **Pmax**.
@@ -59,12 +59,12 @@ The user then has the ability to adjust the contraction and relaxation fit regio
   <em> Figure 3. RV IsoMax: Pmax estimation and refinement.</em>
 </p> 
 
-### Quality checks
+## Quality checks
 Two important conditions are identified in the workflow. These alerts are quality-control prompts
-#### A. Sinusoidal fit does not converge
+### A. Sinusoidal fit does not converge
 The fitting algorithm has not produced a converged estimate with the current regions. Reinspect the waveform, particularly the late relaxation and early contraction boundaries, and refine them as appropriate. 
 
-#### B. Estimated Pmax is below measured peak RV pressure
+### B. Estimated Pmax is below measured peak RV pressure
 An estimated Pmax pressure below the observed peak RV pressure is flagged for review. Inspect the selected landmarks, waveform quality, and fitting regions before accepting or repeating the analysis.
 
 <p align="center">
@@ -73,7 +73,7 @@ An estimated Pmax pressure below the observed peak RV pressure is flagged for re
   <em> Figure 4. RV IsoMax Error checking.</em>
 </p> 
 
-### Comparison of single-beat Methods
+## Comparison of single-beat Methods
 - Compare the fitted curves and Pmax estimates on the same waveform.
 - Differences may arise from the definition of the fitting regions and the underlying estimation approach.
 - Review whether any method's estimate is sensitive to landmark selection or pressure-signal processing.
@@ -84,7 +84,7 @@ An estimated Pmax pressure below the observed peak RV pressure is flagged for re
   <em> Figure 5. Comparison of single-beat methods for estimating Pmax.</em>
 </p> 
 
-### RV function and estimated pressure-volume loops
+## RV function and estimated pressure-volume loops
 Estimated RV pressure-volume relationships and a results display comparing RV IsoMax, second-derivative, and Piecewise outputs
 - Select the Pmax estimation method to use for the displayed RV functional assessment.
 - The interface illustrates pressure-based estimates and options to incorporate measured **stroke volume (SV)** and **end-diastolic volume (EDV)** when available.
