@@ -9,6 +9,7 @@ A web-based version of _RV IsoMax_ is available at [https://vanderpoolrr.shinyap
 The RV IsoMax data analysis pipeline starts with the user selecting and uploading pressure-time data into the platform. The format should automatically detected including native exports from catheterization laboratory systems. The platform then takes the user though the steps of selecting a representative single-beat, Pmax fitting including comparison of different single-beat methods and finally assessment of RV function and representative pressure-volume loops. 
 
 **Workflow:** Import data → identify/select beats → estimate Pmax → review fit and quality alerts → compare methods → review RV function and estimated pressure-volume relationships → export results.
+**Manual:** A more complete description of the platform and workflow is available in the Manual [RV IsoMax Manual/](RV-IsoMax-Manual.pdf)
 
 <p align="center">
   <img src = "RV-IsoMax-Figures/1-RV-IsoMax-workflow.png" width = "60%" alt="RV IsoMax workflow">
@@ -21,7 +22,7 @@ The RV IsoMax data analysis pipeline starts with the user selecting and uploadin
 - Inspect the pressure trace and the automatically detected beat boundaries.
 - Review the identified-beats and select representative beats and exclude beats with artifacts or atypical morphology when appropriate.
 - Inspect the overlaid beats and the averaged waveform before estimating Pmax.
-- 
+
 **Why this matters:** Beat selection can affect the morphology of the averaged pressure trace and therefore the fitted isovolumetric regions. 
 <p align="center">
   <img src = "RV-IsoMax-Figures/2-Single-beat-Selection.png" width = "40%" alt="RV IsoMax beat selection">
