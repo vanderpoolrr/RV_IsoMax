@@ -8,10 +8,8 @@ A web-based version of _RV IsoMax_ is available at [https://vanderpoolrr.shinyap
 ## Overview
 The RV IsoMax data analysis pipeline starts with the user selecting and uploading pressure-time data into the platform. The format should automatically detected including native exports from catheterization laboratory systems. The platform then takes the user though the steps of selecting a representative single-beat, Pmax fitting including comparison of different single-beat methods and finally assessment of RV function and representative pressure-volume loops. 
 
-![RV IsoMax analysis steps](RV-IsoMax-Figures/1-RV-IsoMax-workflow.png)
-
 <p align="center">
-  <img src = "RV-IsoMax-Figures/1-RV-IsoMax-workflow.png" width = "80%" alt="RV IsoMax workflow">
+  <img src = "RV-IsoMax-Figures/1-RV-IsoMax-workflow.png" width = "40%" alt="RV IsoMax workflow">
   <br>
   <em> Figure 1. RV IsoMax analysis workflow.</em>
 </p>  
