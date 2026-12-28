@@ -1,13 +1,14 @@
-# _RV IsoMax_: A web-based single-beat analysis tool for the determination of RV-PA coupling. 
-This is an R Shiny app to assist with the calculation of right ventricular (RV) isovolumetric pressure (RVmax) or the theoretrical maximum pressure the RV could generate if there was no flow. This application has been designed to work with RV pressure waveforms from clinical settings. The RV IsoMax method is semi-automatic by utilizing pressure derivatives to define the early isovolumetric contraction and late isovolumetric relaxation regions for the right ventricle. The program assumes you have an excel file with a digital single-beat.  
+# _RV IsoMax_: A web-based single-beat analysis platform for the determination of RV function and RV-PA coupling. 
+_RV IsoMax_ is a web-based platform for semi-automated estimation of maximum isovolumetric RV pressure (**Pmax**) from clinical RV pressure-time waveforms. It combines automatic beat and pressure-landmark identification with optional user review of physiologically relevant fitting regions. The interface also displays estimates from comparator single-beat methods, clinical estimates of pressure-volume loops and derived RV functional measurements.
 
 A web-based version of _RV IsoMax_ is available at [https://vanderpoolrr.shinyapps.io/RV_IsoMax/](https://vanderpoolrr.shinyapps.io/RV_IsoMax/). Disclaimer: This link may not always be active. Alternatively, download the App.R file and run in RStudio locally. 
 
+> ** Important:** Pmax and derived measures are estimates dependent on the selected waveform, fitting regions, processing choices and physiologic assumptions. 
+
 ## Overview
-The RShiny app for RV single-beat analysis starts with the user uploading an excel file with the digital single beat in the initial panel. The results are then displayed allowing the user to see the sinusoidal fit with the option to adjust the fit regions. 
+The RV IsoMax data analysis pipeline starts with the user selecting and uploading pressure-time data into the platform. The format should automatically detected including native exports from catheterization laboratory systems. The platform then takes the user though the steps of selecting a representative single-beat, Pmax fitting including comparison of different single-beat methods and finally assessment of RV function and representative pressure-volume loops. 
 
-
-![RV IsoMax analysis steps](RV_IsoMax_overview.png)
+![RV IsoMax analysis steps](RV IsoMax Figures/RV IsoMax workflow.png)
 ### Step 1
 The user uploads the excel file (.xlsx) with the single-beat RV pressure data where column A has the time in ms and column B has pressure in mmHg. Once the file is uploaded, the program will determine the RV IsoMax regions for the sinusoidal fit (P = a +b * sin(c*t + d)) and the results will be displayed as shown in Step 2. 
 ### Step 2
