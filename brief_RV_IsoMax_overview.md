@@ -1,10 +1,9 @@
 ## Data Import and Beat Selection
 - Upload the RV pressure-time data and the program should automatically detect Xper 2018, Xper-AZ, and digitized spreadsheet data formats. For digitized spreadsheet data, confirm that time and pressure are correctly interpreted and that the waveform is in the expected units (typically seconds or milliseconds for time and mmHg for pressure, as applicable to the input workflow).
+-- Information on how to convert the binary PWS/PW6 XPER files is available in the (Source_code folder)[Source_code/read_Xper_pw6_20261116.m]
 - Inspect the pressure trace and the automatically detected beat boundaries.
 - Review the identified-beats and select representative beats and exclude beats with artifacts or atypical morphology when appropriate.
 - Inspect the overlaid beats and the averaged waveform before estimating Pmax.
-
-> ** Important:** Information on how to convert the binary PWS/PW6 XPER files is available in the (Source_code folder)[Source_code/read_Xper_pw6_20261116.m]
 
 **Why this matters:** Beat selection can affect the morphology of the averaged pressure trace and therefore the fitted isovolumetric regions. 
 <p align="center">
