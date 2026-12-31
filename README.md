@@ -26,7 +26,7 @@ The RV IsoMax data analysis pipeline starts with the user selecting and uploadin
 3. Agarwal S, Miller A, Hsu S., Rahaghi FN, Visovatti S, Vanderpool RR. RV IsoMax: Development of a web-based single-beat analysis tool for the determination of RV-PA coupling. medRxiv 2025.07.21.25331587; doi: [https://doi.org/10.1101/2025.07.21.25331587](https://www.medrxiv.org/content/10.1101/2025.07.21.25331587v1)
 
 ## RV IsoMax: R Shiny App
-
+The RV IsoMax RShiny app code can be downloaded from the [Source_code](Source_code) folder and run locally with the [`App.R`](Source_code/RV_IsoMax/App.R) file and RStudio.
 
 ### Archive version: Single-beat RV IsoMax
 The initial version of RV IsoMax is available at [https://vanderpoolrr-rv-isomax-archive.share.connect.posit.cloud](https://vanderpoolrr-rv-isomax-archive.share.connect.posit.cloud) and in the [RV IsoMax Archive](RV_IsoMax_archive) 
