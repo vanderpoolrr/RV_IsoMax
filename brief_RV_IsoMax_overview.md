@@ -4,6 +4,8 @@
 - Review the identified-beats and select representative beats and exclude beats with artifacts or atypical morphology when appropriate.
 - Inspect the overlaid beats and the averaged waveform before estimating Pmax.
 
+> ** Important:** Information on how to convert the binary PWS/PW6 XPER files is available in the (Source_code folder)[Source_code/read_Xper_pw6_20261116.m]
+
 **Why this matters:** Beat selection can affect the morphology of the averaged pressure trace and therefore the fitted isovolumetric regions. 
 <p align="center">
   <img src = "RV-IsoMax-Figures/2-Single-beat-Selection.png" width = "40%" alt="RV IsoMax beat selection">
