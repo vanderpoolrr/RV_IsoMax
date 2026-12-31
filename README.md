@@ -11,6 +11,7 @@ The RV IsoMax data analysis pipeline starts with the user selecting and uploadin
 **Workflow:** Import data → identify/select beats → estimate Pmax → review fit and quality alerts → compare methods → review RV function and estimated pressure-volume relationships → export results. 
 
 **Brief Workflow Overview:** A brief overview of the analysis workflow is available [here](brief_RV_IsoMax_overview.md).
+> _Note:_ Information on how to convert the binary PWS/PW6 XPER files is available in the [Source_code folder](Source_code/read_Xper_pw6_20261116.m)
 
 **Manual:** A more complete description of the platform and workflow is available in the Manual [RV IsoMax Manual](RV-IsoMax-Manual.pdf)
 
